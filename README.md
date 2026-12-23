@@ -104,7 +104,7 @@ This creates a folder called `iron` inside your pier.
 **2. Copy the app into it.** From a terminal:
 
 ```sh
-git clone https://github.com/itsTylerIRL/iron
+git clone https://github.com/nosfyl/iron
 cp -r iron/desk/* <your-pier>/iron/
 ```
 
