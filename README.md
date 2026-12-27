@@ -128,6 +128,8 @@ To update later, pull the repo, copy `desk/*` in again and run `|commit %iron`.
 | `desk/web/data.js` | The program, all 44 moves with their guides, the swap options and harder variations, and the dumbbell weights. Edit this to change the training. |
 | `desk/web/app.js` | The four tabs, progression logic, rest timer, charts and training grid. |
 
+In [Vantage](https://github.com/nosfyl/vantage), log from the launcher: `log curl 3x10 25` or `weight 180`.
+
 Nothing leaves your ship; there are no outside services.
 
 ### API

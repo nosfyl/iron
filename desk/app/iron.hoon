@@ -91,6 +91,7 @@
   ?+    site  [(give not-found:gen:server) state]
       ~           [(give (ok 'text/html' (file /web/index/html))) state]
       [%app ~]    [(give (ok 'text/javascript' (file /web/app/js))) state]
+      [%actions ~]  [(give (ok 'text/javascript' (file /web/actions/js))) state]
       [%data ~]   [(give (ok 'text/javascript' (file /web/data/js))) state]
       [%style ~]  [(give (ok 'text/css' (file /web/style/css))) state]
       [%icon ~]   [(give (ok 'image/png' (file /web/icon/png))) state]

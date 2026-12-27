@@ -440,4 +440,10 @@ addEventListener('resize', () => { const t = document.querySelector('.tabs .on')
   show(['today', 'moves', 'progress', 'stats'].includes(tab) ? tab : 'today');
 })();
 
+// something was logged from Vantage's search: read it again. what's being filled in here stays
+new BroadcastChannel('iron').onmessage = async () => {
+  try { const st = await api('/state'); workouts = st.workouts.map(fromApi); weights = st.weights; } catch { return; }
+  const t = document.querySelector('.tabs .on')?.dataset.tab; if (!document.querySelector('dialog[open]') && !/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName)) show(t || 'today');
+};
+
 window.__iron = { plan, nextDay, MOVES, DAYS };
