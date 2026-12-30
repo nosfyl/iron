@@ -86,6 +86,7 @@
   =/  site=(list @t)
     =/  s  site:(parse-request-line:server url.request.req)
     ?.(?=([%apps %iron *] s) ~ t.t.s)
+  =?  site  ?=([%$ ~] site)  ~  ::  /apps/iron/ is the front page too (Glurff asks for it)
   =*  method  method.request.req
   =/  jon=(unit json)
     ?~  body.request.req  ~

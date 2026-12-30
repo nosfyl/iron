@@ -2,7 +2,7 @@
     info+'A dumbbell workout tracker: a 5-day split, move guides, progress charts, streaks and bodyweight.'
     color+0x1c.1a1f
     image+'https://raw.githubusercontent.com/nosfyl/iron/main/desk/web/icon.png'
-    version+[1 0 3]
+    version+[1 0 4]
     website+'https://github.com/nosfyl/iron'
     license+'MIT'
     base+'iron'
